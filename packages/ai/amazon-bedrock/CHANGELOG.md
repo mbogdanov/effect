@@ -1,5 +1,12 @@
 # @effect/ai-amazon-bedrock
 
+## 4.2.3
+
+### Patch Changes
+
+- Updated dependencies [[`2fc4a30`](https://github.com/Effect-TS/effect/commit/2fc4a303887cdc138d9c1603e65d7cb40d870fe0)]:
+  - effect@4.2.3
+
 ## 4.2.2
 
 ### Thanks to these issue reporters

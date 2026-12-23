@@ -1,5 +1,11 @@
 # effect
 
+## 4.2.3
+
+### Patch Changes
+
+- [#11314](https://github.com/Effect-TS/effect/pull/11314) [`2fc4a30`](https://github.com/Effect-TS/effect/commit/2fc4a303887cdc138d9c1603e65d7cb40d870fe0) - Fix `SchemaBinary` encoding for overlapping union members and inherited properties. Property lookup now follows the schema's rules, including requiring own properties for names in `Object.prototype`.
+
 ## 4.2.2
 
 ### Thanks to these issue reporters
